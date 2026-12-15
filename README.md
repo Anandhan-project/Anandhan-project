@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="asset/eye.svg" width="540" alt="Floating eyes animation" />
+  <!-- <img src="asset/eye.svg" width="540" alt="Floating eyes animation" /> -->
 </p>
 
 <h1 align="center">Howdy,I'm Anandhan</h1>
@@ -12,6 +12,9 @@
 
 <p align="center">
 I don't build projects—I unleash them, and the stars weep as they burn.
+</p>
+<p align="centre">
+<img src="asset/bg.jpeg" width=900 height=50 object-cover rounded-2xl>
 </p>
 
 
@@ -77,7 +80,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 
 ### 
 <h2 align="center">⌘ Commit Activity</h2>
-
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph-dark.svg">
@@ -85,15 +88,19 @@ My goal is simple: write clean code, build reliable software, and grow into a so
   <source media="(prefers-color-scheme: light)"
     srcset="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph.svg">
 
-<p align="center">
+
   <img src="https://raw.githubusercontent.com/midnightshady/midnightshady/output/pacman-contribution-graph-dark.svg">
+</picture>
 </p>
 
 <h2 align="center">⌘ Philosophy</h2>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
+
+  
 </p>
 
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="centre">
+<img src="asset/wave.png">
+</p>
