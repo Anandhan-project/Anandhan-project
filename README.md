@@ -59,7 +59,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 <div align="center">
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Anandhan-project&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  <!-- <img src="https://github-readme-stats.shion.dev/api?username=Anandhan-project&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" /> -->
   <img src="https://streak-stats.demolab.com/?user=Anandhan-project&theme=dark&hide_border=false" alt="GitHub Streak" />
 </p>
 
