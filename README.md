@@ -1,5 +1,18 @@
 <p align="center">
-  <img src="asset/eye.png" alt="Banner" width="100%">
+  <svg width="540" height="420" viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg">
+    <!-- eye-1 : top-right -->
+    <image href="asset/eye-1.png" x="270" y="20" width="200" height="200">
+      <animate attributeName="y" values="20;6;20" dur="5s" repeatCount="indefinite" />
+    </image>
+    <!-- eye-2 : middle-center -->
+    <image href="asset/eye-2.png" x="145" y="90" width="180" height="180">
+      <animate attributeName="y" values="90;76;90" dur="6s" begin="0.4s" repeatCount="indefinite" />
+    </image>
+    <!-- eye-3 : bottom (shifted right) -->
+    <image href="asset/eye-3.png" x="25" y="160" width="200" height="200">
+      <animate attributeName="y" values="160;146;160" dur="5s" begin="0.8s" repeatCount="indefinite" />
+    </image>
+  </svg>
 </p>
 
 <h1 align="center">Howdy,I'm Anandhan</h1>
