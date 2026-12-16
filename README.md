@@ -1,18 +1,5 @@
 <p align="center">
-<div style="position:relative; width:260px; height:260px;gap=2; margin:0 auto;">
-  <style>
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-12px); }
-    }
-  </style>
-  <img src="asset/eye-1.png" width="" 
-       style="position:absolute; top:2%; left:-30%; animation: float 5s ease-in-out infinite;" alt="">
-  <img src="asset/eye-2.png" width="" 
-       style="position:absolute; top:30%; left:3%; animation: float 6s ease-in-out infinite 0.4s;" alt="">
-  <img src="asset/eye-3.png" width="" 
-       style="position:absolute; top:60%; left:50%; animation: float 5s ease-in-out infinite 0.8s;" alt="">
-</div>
+  <img src="asset/eye.gif" alt="Floating eyes animation" />
 </p>
 
 <h1 align="center">Howdy,I'm Anandhan</h1>
@@ -75,7 +62,6 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 <div align="center">
 
 <p align="center">
-  <!-- <img src="https://github-readme-stats.shion.dev/api?username=Anandhan-project&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" /> -->
   <img src="https://streak-stats.demolab.com/?user=Anandhan-project&theme=dark&hide_border=false" alt="GitHub Streak" />
 </p>
 
@@ -85,11 +71,6 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 
 </div>
 
-<!-- <h2 align="center">📈 Activity Graph</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=midnightshady&bg_color=1F242C&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16" alt="Activity Graph"/>
-</p> -->
 
 ### 
 <h2 align="center">⌘ Commit Activity</h2>
