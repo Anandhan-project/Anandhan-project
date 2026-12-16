@@ -1,10 +1,11 @@
-<p align="center">
-  <img src="asset/eye.gif" alt="Floating eyes animation" />
-</p>
+
 
 <h1 align="center">Howdy,I'm Anandhan</h1>
 
 <h3 align="center">Forward Deployed Engineer</h3>
+<p align="center">
+  <img src="asset/eye-2.png" alt="Floating eyes animation" />
+</p>
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=482&color=E2E2E2&center=true&vCenter=true&width=435&lines=Bow+before+the+code.+;It+laughs+louder+than+I+do" alt="Typing SVG" /></a>
@@ -43,7 +44,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
     <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="anandhankrishnanT@outlook.com">
+  <a href="mailto:AnandhaKrishnanT+readme@outlook.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="45" />
   </a>
 </p>
@@ -51,10 +52,10 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 <h2 align="center">💻 Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,html,js,python,vercel,firebase,anaconda,django,express,fastapi" alt="Languages & Backend" /><br/>
-  <img src="https://skillicons.dev/icons?i=npm,nextjs,nodejs,nodemon,pnpm,react,reactnative,reactrouter,tailwind,threejs" alt="Frontend & Tools" /><br/>
+  <img src="https://skillicons.dev/icons?i=cpp,html,js,python,vercel,anaconda,django,express,fastapi" alt="Languages & Backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=npm,nodejs,nodemon,pnpm,react,tailwind,threejs" alt="Frontend & Tools" /><br/>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,keras,matplotlib,numpy,pandas,pytorch,sklearn,tensorflow" alt="Data & ML" /><br/>
-  <img src="https://skillicons.dev/icons?i=githubactions,github,jest,eslint,firefox,sonarlint,prettier,postman" alt="DevOps & Testing" />
+  <img src="https://skillicons.dev/icons?i=jest,eslint,firefox,sonarlint,prettier,postman" alt="DevOps & Testing" />
 </p>
 
 <h2 align="center">📊 GitHub Stats</h2>
