@@ -1,5 +1,18 @@
 <p align="center">
-  <!-- <img src="asset/eye.svg" width="540" alt="Floating eyes animation" /> -->
+<div style="position:relative; width:260px; height:260px;gap=2; margin:0 auto;">
+  <style>
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+  </style>
+  <img src="asset/eye-1.png" width="" 
+       style="position:absolute; top:2%; left:-30%; animation: float 5s ease-in-out infinite;" alt="">
+  <img src="asset/eye-2.png" width="" 
+       style="position:absolute; top:30%; left:3%; animation: float 6s ease-in-out infinite 0.4s;" alt="">
+  <img src="asset/eye-3.png" width="" 
+       style="position:absolute; top:60%; left:50%; animation: float 5s ease-in-out infinite 0.8s;" alt="">
+</div>
 </p>
 
 <h1 align="center">Howdy,I'm Anandhan</h1>
