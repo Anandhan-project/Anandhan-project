@@ -7,9 +7,9 @@
   <img src="asset/eye-2.png" alt="Floating eyes animation" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=482&color=E2E2E2&center=true&vCenter=true&width=435&lines=Bow+before+the+code.+;It+laughs+louder+than+I+do" alt="Typing SVG" /></a>
-</p>
+</p> -->
 
 <p align="center">
 I don't build projects—I unleash them, and the stars weep as they burn.
